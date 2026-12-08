@@ -6,6 +6,6 @@
     <circle cx="95" cy="20" r="85" fill="#3e4f60"/>
     <rect x="-22" y="40" width="44" height="130" rx="6" fill="#f8551d"/>
   </g>
-  <text x="600" y="560" text-anchor="middle" font-family="Montserrat, Roboto, Arial, sans-serif" font-weight="800" font-size="104" fill="#3e4f60">TREE SERVICE FINDER</text>
-  <text x="600" y="650" text-anchor="middle" font-family="Montserrat, Roboto, Arial, sans-serif" font-weight="600" font-size="50" fill="#f8551d">Pinellas &amp; Hillsborough Counties, FL</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Montserrat, Roboto, Arial, sans-serif" font-weight="800" font-size="96" textLength="1080" lengthAdjust="spacingAndGlyphs" fill="#3e4f60">TREE SERVICE FINDER</text>
+  <text x="600" y="650" text-anchor="middle" font-family="Montserrat, Roboto, Arial, sans-serif" font-weight="600" font-size="48" textLength="980" lengthAdjust="spacingAndGlyphs" fill="#f8551d">Pinellas &amp; Hillsborough Counties, FL</text>
 </svg>
